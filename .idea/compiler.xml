@@ -6,6 +6,11 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+      </profile>
+      <profile name="Annotation profile for CICD-GithubActions" enabled="true">
+        <sourceOutputDir name="CICD-GithubActions/target/generated-sources/annotations" />
+        <sourceTestOutputDir name="CICD-GithubActions/target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
         <module name="CICD-GithubActions" />
       </profile>
     </annotationProcessing>
